@@ -18,8 +18,8 @@ from datetime import datetime
 
 # Coloca tus credenciales aquí. Para mayor seguridad en un entorno de producción,
 # es recomendable usar variables de entorno.
-TOKEN = "8054848684:AAGdvM5hy3jtEgTwsY5HNo6v66PT2-tey5
-ADMIN_ID = 6401761511 
+TOKEN = ""
+ADMIN_ID = 
 
 DATABASE_FILE = "bot_database.json"
 LOG_FILE = "bot_activity.log"
