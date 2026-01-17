@@ -76,13 +76,13 @@
 
 ## Créditos y licencia
 
-Desarrollado por **Alvaro Manzo** (@alvarito_y) para fines educativos y pruebas éticas.
+Desarrollado por **Alvaro Manzo** (@Alvaro-Manzo) para fines educativos y pruebas éticas.
 
 Licencia: [MIT](LICENSE)
 
 ***
 
-¿Dudas, errores o necesitas soporte? Contáctame vía Telegram.
+¿Dudas, errores o necesitas soporte? Contáctame
 
 ***
 
