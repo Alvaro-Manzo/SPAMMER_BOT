@@ -83,6 +83,7 @@ Licencia: [MIT](LICENSE)
 ***
 
 ¿Dudas, errores o necesitas soporte? Contáctame
+CORREO: jogobonito029@gmail.com
 
 ***
 
